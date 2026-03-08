@@ -15,3 +15,6 @@ env/
 .idea/
 *.swp
 .DS_Store
+
+# 付费内容（仅在知识星球发布）
+docs/付费内容/
