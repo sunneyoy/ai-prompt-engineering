@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+downloads/
+*.egg-info/
+venv/
+env/
+.venv
+.vscode/
+.idea/
+*.swp
+.DS_Store
